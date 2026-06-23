@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#f4f6f9;
+        }
+
+        nav{
+            background:#1e293b;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav button{
+            background:none;
+            border:none;
+            color:white;
+            font-size:18px;
+            margin:0 15px;
+            cursor:pointer;
+        }
+
+        nav button:hover{
+            color:#38bdf8;
+        }
+
+        header{
+            background:linear-gradient(to right,#01060a);
+            color:white;
+            text-align:center;
+            padding:40px;
+        }
+
+        .profile{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            border:4px solid white;
+        }
+
+        .content{
+            background:white;
+            margin:20px;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px lightgray;
+            min-height:400px;
+        }
+
+        .section{
+            display:none;
+        }
+
+        .active{
+            display:block;
+        }
+
+        h2{
+            color:black;
+        }
+
+        .card{
+            background:#f8fafc;
+            padding:15px;
+            margin:10px 0;
+            border-left:5px solid black;
+        }
+
+        footer{
+            background:#1e293b;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+        .resume-btn{
+            background:#028345;
+            color:white;
+            border:none;
+            padding:12px 15px;
+            font-size:14px;
+            font-weight:bold;
+            cursor:pointer;
+            border-radius:8px;
+        }
+        .resume-btn:hover{
+            background:#000601;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('resume')">Resume</button>
+    <button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<header>
+
+    
+    <h1>THARANI SURESH</h1>
+
+    <p>Aspiring Web Developer | Student | Learner</p>
+
+</header>
+
+<div class="content">
+
+    <div id="home" class="section active">
+
+        <h2>Profile</h2>
+
+        <p>
+            Hi, I'm Tharani, a beginner web Developer who is passionate about learning and builder websites. I have basic knowledge of HTML, CSS and JavaScript, and i enjoy creating simple, responsive, and user-friendly web pages. I am continuously improving my skills through projrcts and exploring new technologies to grow as a developer.
+        </p>
+
+       
+
+        <div class="card">
+            <h3>Areas of Interest</h3>
+
+            <ul>
+                <li>Web Development</li>
+                <li>Programming</li>
+                <li>UI Design</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+
+    </div>
+
+    
+
+        
+
+    <div id="skills" class="section">
+
+        <h2>♨️Technical Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            
+        </ul>
+
+        <h2>♨️Professional Skills</h2>
+
+        <ul>
+            
+            <li>Communication</li>
+            <li>Problem Solving</li>
+            <li>Team Work</li>
+        </ul>
+
+        
+        <h2>♨️Tools & Platform</h2>
+
+        <ul>
+            
+            <li>VS Code</li>
+            <li>Git</li>
+            <li>GitHub</li>
+        </ul>
+
+
+    </div>
+
+    <div id="projects" class="section">
+
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>IJERT</h3>
+
+            <p>
+                Authored and published "Enchancing Transparency and Trust in Machine Learning" in IJERT, reflecting my interest in artificical intelligence, explainable AI, and responsible technology development.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Calculator Application</h3>
+
+            <p>
+                Created a calculator with scientific functions,
+                history feature, and responsive interface.
+            </p>
+        </div>
+
+    </div>
+
+    <div id="resume" class="section">
+
+        <h2>Resume!!</h2>
+
+        <p>Explore my resume to learn more about my skills, projects, and qualifications.
+        </p>
+
+        <a href="resume.html">
+            <button class="resume-btn">Click Resume</button>
+        </a>
+
+    </div>
+
+    <div id="contact" class="section">
+
+        <h2>Contact Information</h2>
+
+        <p><b>Email:</b>tharuu2521@gmail.com</p>
+
+        <p><b>Phone:</b> +91 7558699300</p>
+
+       
+
+        
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Tharani Suresh | Portfolio Website</p>
+</footer>
+
+<script>
+
+function showSection(sectionId){
+
+    let sections = document.querySelectorAll('.section');
+
+    sections.forEach(function(section){
+        section.classList.remove('active');
+    });
+
+    document.getElementById(sectionId).classList.add('active');
+}
+
+</script>
+
+</body>
+</html>
